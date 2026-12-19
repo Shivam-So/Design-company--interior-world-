@@ -396,6 +396,11 @@ h1 em, h2 em { color: var(--gold); font-style: italic; }
   .site-footer .footer-phones a { margin:0; }
   .site-footer .footer-bottom { display:block; margin-top:34px; padding-top:18px; font-size:13px; line-height:1.5; }
 }
+@media (max-width:800px) {
+  .wardrobe-page .design-gallery-grid,
+  .wardrobe-page .design-gallery-grid:has(> :nth-child(3):last-child) { grid-template-columns:1fr !important; gap:18px !important; }
+  .wardrobe-page .design-gallery-grid .design-placeholder { min-height:280px; aspect-ratio:4 / 3; }
+}
 .site-footer .footer-phones { display:flex; gap:16px; margin:16px 0 10px; }
 .site-footer .footer-phones a { display:inline-block; margin:0; }
 
