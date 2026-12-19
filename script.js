@@ -71,6 +71,12 @@ if (designLink) {
     ['Pooja Mandir Designs','pooja-mandir-designs.html'], ['Kids Room Designs','kids-room-designs.html']
   ].map(([label, href]) => `<a href="${href}">${label}</a>`).join('');
   designLink.appendChild(menu);
+  designLink.addEventListener('click', (event) => {
+    if (window.matchMedia('(max-width: 900px)').matches && event.target.closest('.ideas-link') === designLink) {
+      event.preventDefault();
+      designLink.classList.toggle('menu-open');
+    }
+  });
 }
 
 document.querySelectorAll('.site-nav').forEach((siteNav) => {

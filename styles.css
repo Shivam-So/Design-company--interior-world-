@@ -465,6 +465,7 @@ textarea {
 @media (max-width: 900px) { h1, h2, .video-hero h1, .inner-page h1 { font-size: 52px; } }
 @media (max-width: 520px) { .brand { font-size: 21px; } h1, h2, .video-hero h1, .inner-page h1 { font-size: 42px; } .intro { font-size: 17px; } .hero-actions { align-items: flex-start; flex-direction: column; gap: 24px; } .button { min-height: 62px; padding: 0 26px; } .hero-art { min-height: 280px; } .art-frame-one { width: 170px; height: 240px; } }
 @media (max-width: 900px) { .design-dropdown { position: static; display: none; width: 100%; margin-top: 14px; padding: 10px 0; transform: none; box-shadow: none; border: 0; background: transparent; } .ideas-link:hover .design-dropdown, .ideas-link:focus-within .design-dropdown { display: grid; transform: none; } .design-dropdown a { color: #eee; font-size: 14px; padding: 9px 0; } }
+@media (max-width: 900px) { .ideas-link.menu-open .design-dropdown { display:grid; transform:none; visibility:visible; opacity:1; } .ideas-link.menu-open > span { transform:rotate(225deg); } }
 @media (max-width: 900px) { .location-dropdown { position:static; display:none; margin-top:10px; padding:8px 0; transform:none; box-shadow:none; border:0; background:transparent; } .location-menu:hover .location-dropdown, .location-menu:focus-within .location-dropdown { display:grid; transform:none; } .location-dropdown a { color:#eee; padding:8px 0; } }
 @media (prefers-reduced-motion: reduce) { body.js-ready main > section, body.js-ready .site-footer { opacity: 1; transform: none; transition: none; } }
 
