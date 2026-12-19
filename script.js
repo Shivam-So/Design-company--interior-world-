@@ -72,8 +72,10 @@ if (designLink) {
   ].map(([label, href]) => `<a href="${href}">${label}</a>`).join('');
   designLink.appendChild(menu);
   designLink.addEventListener('click', (event) => {
+    if (window.matchMedia('(max-width: 900px)').matches && event.target.closest('.design-dropdown')) return;
     if (window.matchMedia('(max-width: 900px)').matches && event.target.closest('.ideas-link') === designLink) {
       event.preventDefault();
+      event.stopPropagation();
       designLink.classList.toggle('menu-open');
     }
   });
@@ -284,6 +286,7 @@ activeMenuButton?.addEventListener('click', () => {
 
 document.querySelectorAll('.site-nav a').forEach((link) => {
   link.addEventListener('click', () => {
+    if (link.classList.contains('ideas-link') && window.matchMedia('(max-width: 900px)').matches) return;
     activeNav.classList.remove('open');
     activeMenuButton?.setAttribute('aria-expanded', 'false');
   });
