@@ -732,3 +732,51 @@ body.js-ready .contact-intro { animation: contact-card-in .7s cubic-bezier(.2,.7
 @media (max-width: 800px) {
   .detail-info h1 { font-size: 27px !important; }
 }
+
+/* Final mobile layout pass across every page. */
+@media (max-width: 600px) {
+  html, body { width:100%; max-width:100%; overflow-x:hidden; }
+  .site-header { min-height:72px; padding:0 16px; }
+  .brand { gap:8px; font-size:19px; }
+  .brand img { width:42px; height:42px; }
+  .site-nav { top:72px; padding:20px 22px; gap:16px; }
+  .site-nav a, .location-menu > button { font-size:16px; }
+  .contact-link { padding:10px 16px; }
+  .hero, .video-hero { min-height:calc(100svh - 72px); padding:58px 22px 70px; }
+  .video-hero .hero-copy { max-width:100%; }
+  .video-hero h1 { font-size:clamp(42px,12vw,58px); line-height:.95; }
+  .video-hero .intro { font-size:17px; line-height:1.5; }
+  .hero-actions { flex-wrap:wrap; }
+  .our-work, .universe-section, .trusted-brands, .testimonials { padding-left:18px; padding-right:18px; }
+  .work-columns, .universe-layout, .comparison-grid, .testimonial-grid { grid-template-columns:1fr; }
+  .work-card { min-height:190px; }
+  .universe-section h2, .trusted-brands h2, .testimonials h2 { font-size:36px; line-height:1.05; }
+  .material-tray { grid-template-columns:repeat(2,1fr); }
+  .logo-track { gap:45px; }
+  .services-intro { padding:28px 18px 8px !important; }
+  .services-page .service-tabs { gap:18px; overflow-x:auto; justify-content:flex-start; }
+  .service-cards { grid-template-columns:1fr !important; margin:0 auto 48px; padding:0 18px; }
+  .service-cards article { min-width:0; }
+  .portfolio-page { padding:34px 16px 60px; }
+  .portfolio-heading h1 { font-size:38px; line-height:1.05; }
+  .portfolio-grid { grid-template-columns:1fr !important; gap:18px; }
+  .portfolio-card > div { height:230px; }
+  .portfolio-pagination { gap:10px; flex-wrap:wrap; font-size:12px; }
+  .portfolio-modal { padding:8px; }
+  .modal-panel { width:100%; max-height:96svh; border-radius:12px; }
+  .modal-image { min-height:220px; max-height:38svh; }
+  .modal-info { padding:18px 16px; }
+  .detail-product { padding:0 12px 44px; }
+  .detail-layout { grid-template-columns:1fr; gap:14px; }
+  .detail-image-wrap { height:58svh; min-height:300px; border-radius:14px; }
+  .detail-info { padding:20px 16px 24px; border-radius:14px; }
+  .detail-info h1 { font-size:25px !important; }
+  .detail-strip { overflow:hidden; }
+  .consult-cards { grid-template-columns:1fr; }
+  .contact-page { padding:32px 12px 60px; }
+  .contact-layout { grid-template-columns:1fr !important; gap:22px !important; }
+  .contact-intro, .design-request-form { width:100%; padding:22px 18px; }
+  .form-row { grid-template-columns:1fr; gap:0; }
+  .contact-list small { margin-left:28px; }
+  .site-footer { padding:48px 20px 22px; }
+}
